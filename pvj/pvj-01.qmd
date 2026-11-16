@@ -113,17 +113,22 @@ rhr_yearly
 ```{r}
 # viz: Resting Heart Rate Over Time
 ggplot(rhr, aes(x = date, y = resting_hr, color = year)) +
-  geom_point(alpha = 0.3, size = 2) +
+  geom_point(alpha = 0.3, size = 1.5) +
   geom_line(alpha = 0.3) +
   labs(
-    title = "how has my resting heart rate (rhr) changed?",
-    subtitle = "rhs from 2025 to 2026",
+    title = "How Has My Resting Heart Rate (RHR) Changed?",
+    subtitle = "RHR from 2025 to 2026",
     x = "date",
     y = "rhr (bpm)",
     caption = "export by Apple Health, January 2025 - October 2026"
   ) +
   theme_minimal()
 ```
+
+
+::: {.callout-note title="observation 1: daily rhr changes"}
+My daily rhr fluctuated quite a bit between January 2025 and October 2026, mostly staying between ~60 and ~77 bpm. There were also a few noticeable peaks/outliers, especially in 2025, with the highest reaching around 95 bpm. It might be a short period wearing Apple watch during exercise or illness. This made me interested in looking at monthly averages to see whether there were patterns that were harder to notice in the daily data.
+:::
 
 ```{r}
 # Macalester academic calendar
@@ -157,6 +162,12 @@ ggplot(rhr_monthly, aes(x = month, y = mean_rhr)) +
   theme_minimal()
 ```
 
+
+::: {.callout-note title="observation 2: monthly"}
+After combining the data from both years, I noticed that my average rhr was generally higher during the summer months, especially June and July, with July having the highest average at around ~69 bpm. March and Sept had relatively low averages, around 65–66 bpm. This suggests that my rhr may be different during the year, but combining 2025 and 2026 could hide differences between the two years.
+:::
+
+
 ```{r}
 # average rhr by year and month
 rhr_monthly_year <- rhr |>
@@ -180,6 +191,11 @@ ggplot(rhr_monthly_year, aes(x = month, y = mean_rhr)) +
   facet_wrap(~year) +
   theme_minimal()
 ```
+
+::: {.callout-note title="observation 3: comparing two years"}
+Separating 2025 and 2026 revealed different monthly patterns. In 2025, my rhr increased noticeably in Apr, June, and July, while in 2026 the changes were generally smaller, except for a peak in August. My average RHR also appeared lower in several months of 2026 compared with the same months in 2025. This makes me wonder whether changes in my routine between the two years might be related to these differences, especially during semesters and summer breaks.
+:::
+
 
 ```{r}
 # convert dates in academic calendar
@@ -248,20 +264,32 @@ rhr_semester_avg
 
 ```{r}
 # viz: rhr across these four academic periods
-ggplot(rhr_semester_avg, aes(x = semester, y = mean_rhr, color = semester)) +
-  geom_point(size = 2) +
+ggplot(rhr_semester, aes(x = semester, y = resting_hr)) +
+  geom_point(color = "lightblue", alpha = 0.3, size = 2) +
+  geom_point(
+    data = rhr_semester_avg,
+    aes(x = semester, y = mean_rhr),
+    color = "darkred",
+    size = 3
+  ) +
   labs(
     title = "my rhr across four academic semesters",
     subtitle = "average rhr in spring and fall, 2025–2026",
     x = "semester",
     y = "average rhr (bpm)",
-    color = "semester",
     caption = "source: Apple Health & Macalester Calendar"
   ) +
   theme_minimal()
 ```
 
-::: {.callout-note title = observations}
+::: {.callout-note title="observation 4: rhr across academic semesters"}
+
+The light blue points show my daily rhr, while the dark red points represent the average rhr for each semester. Fall 2025 had the highest average, while Fall 2026 had the lowest. However, the daily RHR values overlap quite a bit across all four semesters. The academic calendar may not explain these changes, and other factors such as sleep, exercise, and daily routines could also be factors to keep investigate.
+:::
+
+
+
+::: {.callout-note title = "final observations"}
 My average rhr was lower in 2026 than in 2025 for both Spring and Fall. In both years, my rhr was also slightly higher in Spring than in Fall. The difference between the four groups was relatively small, but the pattern was at least consistent across the two years.
 
 my originally thought is wanted to see whether my heart rate changes with my academic schedule. However, these results do not necessarily mean that academic stress caused the differences, since RHR can also be affected by sleep, exercise, emotions, and other factors.
