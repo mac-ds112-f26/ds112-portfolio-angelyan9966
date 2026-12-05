@@ -1,5 +1,297 @@
 ---
 title: "Personal Visualization Journey"
 ---
+Prepare and load the resting heart rate data for my PVJ. I exported the data from my phone, and it’s only available as an xml. file. Online tools cannot successfully convert xml. to csv.
+```{r}
+library(ggplot2)
+library(tidyverse)
+library(dplyr)
+library(xml2)
 
-Add content here
+# Path to apple health xml
+file_path <- "pvj/apple_health_export/export.xml"
+```
+
+# AI Assistance to translate xml file into csv:
+
+```{r}
+file_path <- path.expand(
+  "~/Documents/GitHub/ds112-portfolio-angelyan9966/pvj/apple_health_export/export.xml"
+)
+
+# Open the XML file for reading
+con <- file(file_path, open = "r")
+
+rhr_lines <- character()
+
+repeat {
+  lines <- readLines(con, n = 10000, warn = FALSE)
+
+  if (length(lines) == 0) break
+
+  matches <- grep(
+    'type="HKQuantityTypeIdentifierRestingHeartRate"',
+    lines,
+    value = TRUE,
+    fixed = TRUE
+  )
+
+  rhr_lines <- c(rhr_lines, matches)
+}
+
+close(con)
+
+# Check the number of records
+length(rhr_lines)
+
+# Extract attributes from the XML records
+extract_attr <- function(lines, attribute) {
+  pattern <- paste0('.* ', attribute, '="([^"]*)".*')
+
+  ifelse(
+    grepl(paste0(' ', attribute, '="'), lines),
+    sub(pattern, "\\1", lines),
+    NA_character_
+  )
+}
+
+rhr <- tibble(
+  date = extract_attr(rhr_lines, "startDate"),
+  resting_hr = as.numeric(extract_attr(rhr_lines, "value")),
+  unit = extract_attr(rhr_lines, "unit")
+)
+
+# Explore the extracted data
+head(rhr)
+glimpse(rhr)
+summary(rhr)
+
+# Date conversion
+rhr <- rhr %>%
+  mutate(date = as.Date(substr(date, 1, 10)))
+
+# Save the extracted data locally
+write_csv(rhr, file.path(dirname(file_path), "..",
+                         "resting_heart_rate.csv"))
+```
+
+# my work start here
+
+::: {.intro}
+## My Resting Heart Rate (2025–2026)
+For my PVJ I chose to explore my resting heart rate (rhr), by using data collected by my apple health. rhr is the number of times the heart beats per minute while the body is at rest. it can be influced at different factors. This project I will focus on the time in 2025 - 2026, especially as my daily routine shifts between academic semester, summer intern, and breaks. I hope to explore some noticeable patterns over time and how they might be impacted.
+:::
+
+```{r}
+# Load data
+rhr <- read_csv("pvj/resting_heart_rate.csv")
+
+# Filter data from 2025 to 2026
+rhr <- rhr |>
+  filter(date >= as.Date("2025-01-01"), date <= as.Date("2026-10-28"))
+
+# Explore the dataset
+glimpse(rhr)
+summary(rhr)
+nrow(rhr)
+```
+
+```{r}
+# Create by year and month
+rhr <- rhr |>
+  mutate(year = year(date), month = month(date))
+```
+
+```{r}
+# Summarize rhr by year first
+rhr_yearly <- rhr |>
+  group_by(year) |>
+   summarize(mean_rhr = mean(resting_hr))
+rhr_yearly
+```
+
+```{r}
+# viz: Resting Heart Rate Over Time
+ggplot(rhr, aes(x = date, y = resting_hr, color = year)) +
+  geom_point(alpha = 0.3, size = 1.5) +
+  geom_line(alpha = 0.3) +
+  labs(
+    title = "How Has My Resting Heart Rate (RHR) Changed?",
+    subtitle = "RHR from 2025 to 2026",
+    x = "date",
+    y = "rhr (bpm)",
+    caption = "export by Apple Health, January 2025 - October 2026"
+  ) +
+  theme_minimal()
+```
+
+
+::: {.callout-note title="observation 1: daily rhr changes"}
+My daily rhr fluctuated quite a bit between January 2025 and October 2026, mostly staying between ~60 and ~77 bpm. There were also a few noticeable peaks/outliers, especially in 2025, with the highest reaching around 95 bpm. It might be a short period wearing Apple watch during exercise or illness. This made me interested in looking at monthly averages to see whether there were patterns that were harder to notice in the daily data.
+:::
+
+```{r}
+# Macalester academic calendar
+academic_calendar <- read_csv("pvj/Macalester_Academic_25-26.csv")
+
+# the dataset
+glimpse(academic_calendar)
+head(academic_calendar)
+```
+```{r}
+# average rhr in month
+
+rhr_monthly <- rhr |>
+  group_by(month) |>
+  summarize(mean_rhr = mean(resting_hr))
+rhr_monthly
+```
+
+```{r}
+#viz: average rhr by month
+ggplot(rhr_monthly, aes(x = month, y = mean_rhr)) +
+  geom_line(color = "lightblue") +
+  geom_point(color = "orange", size = 2) +
+  labs(
+    title = "does my rhr change by month?",
+    subtitle = "monthly average rhr across 2025 and 2026",
+    x = "month",
+    y = "average rhr (bpm)",
+    caption = "source: export by Apple Health, January 2025 - October 2026"
+  ) +
+  theme_minimal()
+```
+
+
+::: {.callout-note title="observation 2: monthly"}
+After combining the data from both years, I noticed that my average rhr was generally higher during the summer months, especially June and July, with July having the highest average at around ~69 bpm. March and Sept had relatively low averages, around 65–66 bpm. This suggests that my rhr may be different during the year, but combining 2025 and 2026 could hide differences between the two years.
+:::
+
+
+```{r}
+# average rhr by year and month
+rhr_monthly_year <- rhr |>
+  group_by(year, month) |>
+  summarize(mean_rhr = mean(resting_hr))
+rhr_monthly_year
+```
+
+```{r}
+# viz: compare monthly rhr by year
+ggplot(rhr_monthly_year, aes(x = month, y = mean_rhr)) +
+  geom_line(color = "lightblue") +
+  geom_point(color = "darkred", size = 2) +
+  labs(
+    title = "monthly rhr in 2025 and 2026",
+    subtitle = "comparing monthly average rhr in two years",
+    x = "month",
+    y = "average rhr (bpm)",
+    caption = "source: export by Apple Health, January 2025 - October 2026"
+  ) +
+  facet_wrap(~year) +
+  theme_minimal()
+```
+
+::: {.callout-note title="observation 3: comparing two years"}
+Separating 2025 and 2026 revealed different monthly patterns. In 2025, my rhr increased noticeably in Apr, June, and July, while in 2026 the changes were generally smaller, except for a peak in August. My average RHR also appeared lower in several months of 2026 compared with the same months in 2025. This makes me wonder whether changes in my routine between the two years might be related to these differences, especially during semesters and summer breaks.
+:::
+
+
+```{r}
+# convert dates in academic calendar
+academic_calendar <- academic_calendar |>
+  mutate(start = mdy(start), end = mdy(end))
+```
+
+```{r}
+# four academic semesters
+
+# Spring 2025
+spring_2025 <- rhr |>
+  filter(date >= as.Date("2025-01-23"),
+         date <= as.Date("2025-05-12")) |>
+  summarize(mean_rhr = mean(resting_hr))
+
+# Fall 2025
+fall_2025 <- rhr |>
+  filter(date >= as.Date("2025-09-02"),
+         date <= as.Date("2025-12-17")) |>
+  summarize(mean_rhr = mean(resting_hr))
+
+# Spring 2026
+spring_2026 <- rhr |>
+  filter(date >= as.Date("2026-01-22"),
+         date <= as.Date("2026-05-11")) |>
+  summarize(mean_rhr = mean(resting_hr))
+
+# Fall 2026
+fall_2026 <- rhr |>
+  filter(date >= as.Date("2026-09-08"),
+         date <= as.Date("2026-10-28")) |>
+  summarize(mean_rhr = mean(resting_hr))
+```
+
+```{r}
+# average mean for four semester
+spring_2025
+fall_2025
+spring_2026
+fall_2026
+```
+
+```{r}
+# filter academic semesters
+rhr_semester <- rhr |>
+  mutate(
+    spring_2025 = date >= as.Date("2025-01-23") & date <= as.Date("2025-05-12"),
+    fall_2025 = date >= as.Date("2025-09-02") & date <= as.Date("2025-12-17"),
+    spring_2026 = date >= as.Date("2026-01-22") & date <= as.Date("2026-05-11"),
+    fall_2026 = date >= as.Date("2026-09-08") & date <= as.Date("2026-10-28")
+  ) |>
+  pivot_longer(
+    cols = c(spring_2025, fall_2025, spring_2026, fall_2026),
+    names_to = "semester",
+    values_to = "included"
+  ) |>
+  filter(included == TRUE)
+
+# average rhr by year and academic period
+rhr_semester_avg <- rhr_semester |>
+  group_by(semester) |>
+  summarize(mean_rhr = mean(resting_hr))
+rhr_semester_avg                            
+```
+
+```{r}
+# viz: rhr across these four academic periods
+ggplot(rhr_semester, aes(x = semester, y = resting_hr)) +
+  geom_point(color = "lightblue", alpha = 0.3, size = 2) +
+  geom_point(
+    data = rhr_semester_avg,
+    aes(x = semester, y = mean_rhr),
+    color = "darkred",
+    size = 3
+  ) +
+  labs(
+    title = "my rhr across four academic semesters",
+    subtitle = "average rhr in spring and fall, 2025–2026",
+    x = "semester",
+    y = "average rhr (bpm)",
+    caption = "source: Apple Health & Macalester Calendar"
+  ) +
+  theme_minimal()
+```
+
+::: {.callout-note title="observation 4: rhr across academic semesters"}
+
+The light blue points show my daily rhr, while the dark red points represent the average rhr for each semester. Fall 2025 had the highest average, while Fall 2026 had the lowest. However, the daily RHR values overlap quite a bit across all four semesters. The academic calendar may not explain these changes, and other factors such as sleep, exercise, and daily routines could also be factors to keep investigate.
+:::
+
+
+
+::: {.callout-note title = "final observations"}
+My average rhr was lower in 2026 than in 2025 for both Spring and Fall. In both years, my rhr was also slightly higher in Spring than in Fall. The difference between the four groups was relatively small, but the pattern was at least consistent across the two years.
+
+my originally thought is wanted to see whether my heart rate changes with my academic schedule. However, these results do not necessarily mean that academic stress caused the differences, since RHR can also be affected by sleep, exercise, emotions, and other factors.
+:::
+
