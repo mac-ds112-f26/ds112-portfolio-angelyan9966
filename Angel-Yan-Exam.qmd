@@ -84,3 +84,144 @@ ggplot(inner_data, aes(x = Period, y = iPod)) +
   )
 ```
 
+Exam 3
+
+Missing Data & Selection Bias: How Does Using drop_na() Affect Our Understanding of Mount Everest Expeditions?
+
+```{r}
+library(tidyverse)
+
+members <- read_csv("https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2020/2020-09-22/members.csv")
+```
+
+```{r}
+everest <- members |>
+  filter(peak_id == "EVER")
+```
+
+```{r}
+# check 1996 which is the year in the movie of Everest
+everest_1996 <- everest |>
+  filter(year == 1996)
+```
+
+```{r}
+# Identify missing data
+everest |>
+  summarize(
+    total = n(),
+    missing_age = sum(is.na(age)),
+    missing_pct = mean(is.na(age)) * 100
+  )
+```
+
+```{r}
+# whether the missing values are concentrated in a specific group of people
+everest |>
+  group_by(hired) |>
+  summarize(
+    total = n(),
+    missing_age = sum(is.na(age)),
+    missing_pct = mean(is.na(age)) * 100
+  )
+```
+
+```{r}
+# Remove records with missing age values
+everest_clean <- everest |>
+  drop_na(age)
+```
+
+```{r}
+# Calculate success rates before removing missing values
+everest |>
+  group_by(hired) |>
+  summarize(
+    total = n(),
+    success_rate = mean(success, na.rm = TRUE) * 100
+  )
+```
+
+```{r}
+# Calculate success rates after removing missing values
+everest_clean |>
+  group_by(hired) |>
+  summarize(
+    total = n(),
+    success_rate = mean(success, na.rm = TRUE) * 100
+  )
+```
+
+```{r}
+everest |>
+  group_by(hired) |>
+  summarize(
+    missing_pct = mean(is.na(age)) * 100
+  ) |>
+  mutate(
+    hired = if_else(hired, "Hired", "Non-hired")
+  ) |>
+  ggplot(aes(x = hired, y = missing_pct, fill = hired)) +
+  geom_col(width = 0.6) +
+  geom_text(
+    aes(label = paste0(round(missing_pct, 2), "%")),
+    vjust = -0.5
+  ) +
+  scale_fill_manual(
+    values = c("Non-hired" = "steelblue",
+               "Hired" = "darkorange")
+  ) +
+  labs(
+    title = "Missing Age by Climber Type",
+    x = NULL,
+    y = "Missing Age (%)"
+  ) +
+  ylim(0, 6) +
+  theme_minimal() +
+  theme(legend.position = "none")
+```
+
+```{r}
+# Combine the original and cleaned datasets
+everest_compare <- bind_rows(
+  everest |>
+    mutate(dataset = "Before"),
+  everest_clean |>
+    mutate(dataset = "After")
+)
+```
+
+```{r}
+everest_compare |>
+  group_by(dataset, hired) |>
+  summarize(
+    success_rate = mean(success, na.rm = TRUE) * 100,
+    .groups = "drop"
+  ) |>
+  mutate(
+    hired = if_else(hired, "Hired", "Non-hired"),
+    dataset = factor(dataset, levels = c("Before", "After"))
+  ) |>
+  ggplot(aes(x = dataset, y = success_rate, fill = hired)) +
+  geom_col(position = "dodge", width = 0.7) +
+  geom_text(
+    aes(label = paste0(round(success_rate, 2), "%")),
+    position = position_dodge(width = 0.7),
+    vjust = -0.5
+  ) +
+  scale_fill_manual(
+    values = c("Non-hired" = "steelblue",
+               "Hired" = "darkorange")
+  ) +
+  labs(
+    title = "Success Rate Before vs. After drop_na()",
+    x = NULL,
+    y = "Success Rate (%)",
+    fill = "Climber Type"
+  ) +
+  ylim(0, 100) +
+  theme_minimal()
+```
+
+
+

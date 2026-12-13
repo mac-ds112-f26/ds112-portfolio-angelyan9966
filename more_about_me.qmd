@@ -8,6 +8,31 @@ toc: false
 
 # Angel Yan
 
+## Where I Come From
+
+I am from Tianhe District in Guangzhou, Guangdong, China. I miss the most about my hometown is the traditional and local Cantonese food!
+
+```{r}
+#| echo: false
+
+library(leaflet)
+library(tidyverse)
+
+leaflet() %>%
+  addTiles() %>%
+  setView(lng = 113.361, lat = 23.124, zoom = 12) %>%
+  addMarkers(
+    lng = 113.361,
+    lat = 23.124,
+    popup = "My Hometown: Tianhe District, Guangzhou"
+  )
+```
+
+### Some Food of My Hometown
+
+![Most Famous Cantonese food from Guangzhou](assets/Food/food-guangzhou.png){width=80%}
+
+
 **Media and Cultural Studies | International Studies**
 
 Hi! Welcome to my portfolio. This page is a little more about me outside

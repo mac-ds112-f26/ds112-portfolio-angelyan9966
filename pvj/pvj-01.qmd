@@ -100,6 +100,8 @@ nrow(rhr)
 # Create by year and month
 rhr <- rhr |>
   mutate(year = year(date), month = month(date))
+rhr <- rhr |>
+  mutate(year = factor(year))
 ```
 
 ```{r}
@@ -112,15 +114,21 @@ rhr_yearly
 
 ```{r}
 # viz: Resting Heart Rate Over Time
-ggplot(rhr, aes(x = date, y = resting_hr, color = year)) +
-  geom_point(alpha = 0.3, size = 1.5) +
-  geom_line(alpha = 0.3) +
+ggplot(rhr, aes(x = date, y = resting_hr)) +
+  geom_point(aes(color = year), alpha = 0.3, size = 1.5) +
+  geom_line(aes(color = year), alpha = 0.3) +
+  geom_smooth(color = "midnightblue", se = FALSE, alpha = 0.2) +
   labs(
-    title = "How Has My Resting Heart Rate (RHR) Changed?",
-    subtitle = "RHR from 2025 to 2026",
-    x = "date",
-    y = "rhr (bpm)",
-    caption = "export by Apple Health, January 2025 - October 2026"
+    title = "How Has My Resting Heart Rate (RHR) Changed (2025-2026)?",
+    subtitle = "My RHR remained relatively stable, with a slight downward trend despite a few outliers",
+    x = NULL,
+    y = "RHR (bpm)",
+    caption = paste(
+      "Angel Yan (November 20, 2026)",
+      "Daily RHR and overall trend (dark blue)",
+      "Source: export by Apple Health, January 2025 - October 2026",
+      sep = "\n"
+    )
   ) +
   theme_minimal()
 ```

@@ -88,7 +88,97 @@ Making graphs easier to understand.
 
 **Data Wrangling**
 
-Working with data before plotting.
+data before plotting.
+
+:::
+
+::: {.ica-progress-card .ica-green}
+
+### 09
+
+**Dates**
+
+time related data.
+
+:::
+
+::: {.ica-progress-card .ica-blue}
+
+### 10
+
+**Reshape**
+
+wide and long data.
+
+:::
+
+::: {.ica-progress-card .ica-purple}
+
+### 11
+
+**Join**
+
+Combining different datasets.
+
+:::
+
+::: {.ica-progress-card .ica-orange}
+
+### 12
+
+**Factors**
+
+Organizing categorical variables.
+
+:::
+
+::: {.ica-progress-card .ica-teal}
+
+### 13
+
+**Strings**
+
+text as data.
+
+:::
+
+::: {.ica-progress-card .ica-pink}
+
+### 14
+
+**Data Import**
+
+Preparing raw data.
+
+:::
+
+::: {.ica-progress-card .ica-green}
+
+### 15
+
+**EDA**
+
+Exploring patterns in data.
+
+:::
+
+::: {.ica-progress-card .ica-blue}
+
+### 16
+
+**Crafting Sentences**
+
+Communicating findings clearly.
+
+:::
+
+::: {.ica-progress-card .ica-purple}
+
+### 17
+
+**Communication**
+
+Telling consistence stories through data.
 
 :::
 
@@ -246,5 +336,178 @@ I also learned how `group_by()` can be combined with `summarize()` to compare di
 :::
 
 [Open this activity](08-data-wrangling.qmd)
+
+:::
+
+## 09. Dates
+
+::: {.ica-section .ica-green}
+
+### Working with time
+
+working with dates in R. learned how to extract different parts of a date and use time related data to organize and visualize data.
+
+::: {.ica-tags}
+
+`ymd()`   `year()`   `month()`   `day()`   `wday()`
+
+:::
+
+[Open this activity](09-dates.qmd)
+
+:::
+
+
+## 10. Reshape
+
+::: {.ica-section .ica-blue}
+
+### Changing the structure of data
+
+wide and long data formats and how to transform a dataset depending on what I wanted
+to analyze.
+
+useful in my sustainability research when working with environmental data from different years.
+
+::: {.ica-tags}
+
+`pivot_longer()`   `pivot_wider()`   `names_to`   `values_to`
+
+:::
+
+[Open this activity](10-reshaping-data.qmd)
+
+:::
+
+
+## 11. Join
+
+::: {.ica-section .ica-purple}
+
+### Bringing different datasets together
+
+This activity helped me understand how information from different datasets can be connected through shared variables.
+
+My exam 2 video is about this and different types of joins can produce different results.
+
+::: {.ica-tags}
+
+`left_join()`   `right_join()`   `inner_join()`   `full_join()`
+
+:::
+
+[Open this activity](11-joining-data.qmd)
+
+:::
+
+
+## 12. Factors
+
+::: {.ica-section .ica-orange}
+
+### Organizing categorical variables
+
+I learned how R treats categorical variables and how changing their order can improve a visualization. this can also affect how people read the data.
+
+::: {.ica-tags}
+
+`factor()`   `levels()`   `reorder()`
+
+:::
+
+[Open this activity](12-factors.qmd)
+
+:::
+
+
+## 13. Strings
+
+::: {.ica-section .ica-teal}
+
+### Exploring text as data
+
+I learned how to identify patterns in text and create new variables based on written information.
+
+This is somehow useful in our instant noodle group project when working with product names and flavors.
+
+::: {.ica-tags}
+
+`str_detect()`   `str_length()`   `str_replace()`   `str_to_lower()`
+
+:::
+
+[Open this activity](13-strings.qmd)
+
+:::
+
+
+## 14. Data Import
+
+::: {.ica-section .ica-pink}
+
+### Getting data into R
+
+I learned how to import datasets from different sources and check the data for analysis.
+
+::: {.ica-tags}
+
+`read_csv()`   `read_delim()`   `glimpse()`   `is.na()`   `..` 
+
+:::
+
+:::
+
+
+## 15. Exploratory Data Analysis
+
+::: {.ica-section .ica-green}
+
+### Understanding the data before analyzing it
+
+EDA is an important part of our final group project.
+
+examine distributions, missing values, relationships between variables, and potential limitations that might affect our findings.
+
+::: {.ica-tags}
+
+`mean()`   `median()`   `count()`   `is.na()`   `summarise()`
+
+:::
+
+:::
+
+
+## 16. Crafting Sentences
+
+::: {.ica-section .ica-blue}
+
+### From visualization to interpretation
+
+I should be more aware of the importance of supporting my claims with actual data and avoiding conclusions that go beyond what the visualization shows.
+
+::: {.ica-tags}
+
+`interpretation`   `evidence`   `word choice`   `limitations`
+
+:::
+
+:::
+
+
+## 17. Communication
+
+::: {.ica-section .ica-purple}
+
+### Telling a story through data
+
+This part of the course connected closely with my Media and Cultural Studies major.
+
+how visual design and language influence the way people understand information.
+
+::: {.ica-tags}
+
+`data storytelling`   `visual design`   `audience`   `communication`
+
+:::
 
 :::

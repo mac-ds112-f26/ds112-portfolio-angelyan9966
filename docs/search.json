@@ -139,7 +139,7 @@
     "href": "portfolio.html",
     "title": "Data Science Portfolio",
     "section": "",
-    "text": "Welcome to my Data Science portfolio!\nThis portfolio brings together the work I completed throughout COMP/STAT112 at Macalester College. I started with basic R code and for now gradually moved from one-variable graphs to multivariate and spatial visualization. I will keep update my learning progress! Stay with me\n\n\nMy in-class activities show how my visualization skills developed throughout the semester.\nI started with Quarto and basic R, then worked through:\n\nUnivariate visualization\nBivariate visualization\nMultivariate visualization\nSpatial visualization\nEffective visualization\nData wrangling\n\nExplore my In-Class Activities →\n\n\n\nFor my TidyTuesday project, I explored urban green space around the world using data from UN-Habitat.\nI looked at how green space is distributed across cities, how it differs across regions, and whether cities with more green area also have more green space per person.\nExplore my TidyTuesday project →\n\n\n\nBefore class, I created notes and mind maps to organize important concepts, functions, and visualization methods.\nThese became a visual record of what I learned about R, ggplot2, data visualization, packages, and spatial data.\nExplore my Pre-Class Learning →\n\n\n\nThis section reflects on how my understanding of data visualization changed throughout the course.\nI became more interested not only in making a graph work, but also in thinking about why a visualization works, what it communicates, and how design changes the way people understand data.\nExplore my Visualization Journey →\n\n\n\nThroughout the semester, I became more comfortable with:\n\nR and RStudio\nQuarto\nlibrary and install packages\nggplot2\nChoosing visualizations based on variable type\nHistograms, density plots, boxplots, and scatterplots\nColor, shape, faceting, and other visual encodings\nInteractive and static maps\nThinking about effective visualization\nThe most interesting part is trying to work on the website and the styles like .css"
+    "text": "Welcome to my Data Science portfolio!\nThis portfolio brings together the work I completed throughout COMP/STAT112 at Macalester College. I started with basic R code and for now gradually moved from one-variable graphs to multivariate and spatial visualization. I will keep update my learning progress! Stay with me\n\n\nMy in-class activities show how my visualization skills developed throughout the semester.\nI started with Quarto and basic R, then worked through:\n\nUnivariate visualization\nBivariate visualization\nMultivariate visualization\nSpatial visualization\nEffective visualization\nData wrangling\n\nExplore my In-Class Activities →\n\n\n\nFor my TidyTuesday project, I explored urban green space around the world using data from UN-Habitat.\nI looked at how green space is distributed across cities, how it differs across regions, and whether cities with more green area also have more green space per person.\nExplore my TidyTuesday project →\n\n\n\nBefore class, I created notes and mind maps to organize important concepts, functions, and visualization methods.\nThese became a visual record of what I learned about R, ggplot2, data visualization, packages, and spatial data.\nExplore my Pre-Class Learning →\n\n\n\nThis section reflects on how my understanding of data visualization changed throughout the course.\nI became more interested not only in making a graph work, but also in thinking about why a visualization works, what it communicates, and how design changes the way people understand data.\nExplore my Visualization Journey →\n\n\n\nI tried to complete all the extra challenges in my homework assignments, I also explored how R could be useful off campus. I applied what I learned to my sustainability policy research during my internship.\nExplore my Extras →\n\n\n\nThroughout the semester, I became more comfortable with:\n###💻Coding & Data Preparation - R and RStudio - Quarto - library and install packages - Choosing visualizations based on variable type - Histograms, density plots, boxplots, and scatterplots - Color, shape, faceting, and other visual codings - Data wrangling, dates, reshaping, joining multiple datasets, factors and strings - Thinking about effective visualization - The most interesting part is trying to work on the website and the styles like .css\n###📊Data Visualization\n\nggplot2\nUnivariate,Bivariate, Multivariate, Spatial, Histograms, density plots, boxplots, and scatterplots\nColor, shape, size, and faceting\nmaps with leaflet\nEffective visualization and accessibility"
   },
   {
     "objectID": "portfolio.html#piece-it-together",
@@ -363,7 +363,7 @@
     "href": "experience.html#skills",
     "title": "Experience",
     "section": "Skills",
-    "text": "Skills\n\n\n🎥 Media & Design\n\nAdobe Premiere Pro\nAdobe Photoshop\nAdobe Lightroom\nAdobe Audition\nCanva\nPhotography\nVideo production\n\n\n\n📊 Data & Technology\n\nExcel\nGoogle Drive\nGoogle Earth Pro\nSquarespace\nRStudio\nGitHub\n\n\n\n🌎 Languages\n\nMandarin\nEnglish\nCantonese\n\n\n\n🤝 Other Training\n\nAdult First Aid / CPR\nQPR Suicide Prevention Gatekeeper\nMinnesota State Driver’s License"
+    "text": "Skills\n\n\n🎥 Media & Design\n\nAdobe Premiere Pro\nAdobe Photoshop\nAdobe Lightroom\nAdobe Audition\nCanva\nPhotography\nVideo production\nFlutterFlow & Figma\n\n\n\n📊 Data & Technology\n\nExcel\nGoogle Drive\nGoogle Earth Pro\nSquarespace\nRStudio\nGitHub\n\n\n\n🌎 Languages\n\nMandarin\nEnglish\nCantonese\n\n\n\n🤝 Other Training\n\nAdult First Aid / CPR\nQPR Suicide Prevention Gatekeeper\nMinnesota State Driver’s License"
   },
   {
     "objectID": " portfolio-webpage/More About Me.html",
@@ -412,7 +412,7 @@
     "href": "more_about_me.html",
     "title": "More About Me",
     "section": "",
-    "text": "Media and Cultural Studies | International Studies\nHi! Welcome to my portfolio. This page is a little more about me outside of my Data Science coursework — the things I enjoy, create, and spend my time doing."
+    "text": "I am from Tianhe District in Guangzhou, Guangdong, China. I miss the most about my hometown is the traditional and local Cantonese food!\n\n\n\n\n\n\n\n\n\nMost Famous Cantonese food from Guangzhou\n\nMedia and Cultural Studies | International Studies\nHi! Welcome to my portfolio. This page is a little more about me outside of my Data Science coursework — the things I enjoy, create, and spend my time doing."
   },
   {
     "objectID": "more_about_me.html#piece-it-together",
@@ -685,7 +685,7 @@
     "href": "portfolio.html#what-i-learned",
     "title": "Data Science Portfolio",
     "section": "",
-    "text": "Throughout the semester, I became more comfortable with:\n\nR and RStudio\nQuarto\nlibrary and install packages\nggplot2\nChoosing visualizations based on variable type\nHistograms, density plots, boxplots, and scatterplots\nColor, shape, faceting, and other visual encodings\nInteractive and static maps\nThinking about effective visualization\nThe most interesting part is trying to work on the website and the styles like .css"
+    "text": "Throughout the semester, I became more comfortable with:\n###💻Coding & Data Preparation - R and RStudio - Quarto - library and install packages - Choosing visualizations based on variable type - Histograms, density plots, boxplots, and scatterplots - Color, shape, faceting, and other visual codings - Data wrangling, dates, reshaping, joining multiple datasets, factors and strings - Thinking about effective visualization - The most interesting part is trying to work on the website and the styles like .css\n###📊Data Visualization\n\nggplot2\nUnivariate,Bivariate, Multivariate, Spatial, Histograms, density plots, boxplots, and scatterplots\nColor, shape, size, and faceting\nmaps with leaflet\nEffective visualization and accessibility"
   },
   {
     "objectID": "ica/07-effective-viz.html",
@@ -783,7 +783,7 @@
     "href": "ica/ica-portfolio.html#my-progress",
     "title": "In-Class Activities",
     "section": "My Progress",
-    "text": "My Progress\n\n\n01\nQuarto + R\nGetting used to code and Quarto.\n\n\n03\nUnivariate\nLooking at one variable.\n\n\n04\nBivariate\nComparing two variables.\n\n\n05\nMultivariate\nAdding more information.\n\n\n06\nSpatial\nPutting data on maps.\n\n\n07\nEffective Viz\nMaking graphs easier to understand.\n\n\n08\nData Wrangling\nWorking with data before plotting."
+    "text": "My Progress\n\n\n01\nQuarto + R\nGetting used to code and Quarto.\n\n\n03\nUnivariate\nLooking at one variable.\n\n\n04\nBivariate\nComparing two variables.\n\n\n05\nMultivariate\nAdding more information.\n\n\n06\nSpatial\nPutting data on maps.\n\n\n07\nEffective Viz\nMaking graphs easier to understand.\n\n\n08\nData Wrangling\ndata before plotting.\n\n\n09\nDates\ntime related data.\n\n\n10\nReshape\nwide and long data.\n\n\n11\nJoin\nCombining different datasets.\n\n\n12\nFactors\nOrganizing categorical variables.\n\n\n13\nStrings\ntext as data.\n\n\n14\nData Import\nPreparing raw data.\n\n\n15\nEDA\nExploring patterns in data.\n\n\n16\nCrafting Sentences\nCommunicating findings clearly.\n\n\n17\nCommunication\nTelling consistence stories through data."
   },
   {
     "objectID": "ica/ica-portfolio.html#effective-visualization",
@@ -1077,7 +1077,7 @@
     "href": "Angel-Yan-Exam.html",
     "title": "Angel-Yan-Exam",
     "section": "",
-    "text": "Codelibrary(tidyverse)\n\n\n\nCodepenguins &lt;- read.csv(\"https://raw.githubusercontent.com/allisonhorst/palmerpenguins/main/inst/extdata/penguins.csv\")\n\n\nGraph A\n\nCodeggplot(penguins, aes(x = flipper_length_mm, y = body_mass_g)) +\n  geom_point(color = \"steelblue\") +\n  labs(title = \"Quantitative + Quantitative\", x = \"Flipper Length (mm)\", y = \"Body Mass (g)\") +\n  theme_minimal()\n\n\n\n\n\n\n\nGraph B\n\nCodeggplot(penguins, aes(x = species, y = body_mass_g)) +\n  geom_point(color = \"steelblue\", size = 2) +\n  labs(title = \"Categorical + Quantitative\", x = \"Species\", y = \"Body Mass (g)\") +\n  theme_minimal()\n\n\n\n\n\n\n\n#Graph C\n\nCodeggplot(penguins, aes(x = species, y = sex)) +\n  geom_point(color = \"steelblue\", size = 2) +\n  labs(title = \"Categorical + Categorical\", x = \"Species\", y = \"Sex\") +\n  theme_minimal()\n\n\n\n\n\n\n\n##Exam 2##\n\nCodelibrary(tidyverse)\n\napple &lt;- read.csv(\n  \"https://raw.githubusercontent.com/kjhealy/apple/master/data/apple-all-products-quarterly-sales.csv\"\n)\n\n# iPod dataset\nipod &lt;- apple |&gt;\n  select(Period, iPod) |&gt;\n  filter(!is.na(iPod))\n\n# iPhone dataset\niphone &lt;- apple |&gt;\n  select(Period, iPhone) |&gt;\n  filter(!is.na(iPhone))\n\n# left join\nleft_data &lt;- ipod |&gt;\n  left_join(iphone, by = \"Period\")\n\nggplot(left_data, aes(x = Period, y = iPod)) +\n  geom_line(color = \"darkgreen\") +\n  geom_point(color = \"darkgreen\") +\n  labs(\n    title = \"left join: iPod sales history\",\n    x = \"quarter\",\n    y = \"iPod sales (millions)\"\n  )\n\n\n\n\n\n\n\n\nCode#inner join instead\ninner_data &lt;- ipod |&gt;\n  inner_join(iphone, by = \"Period\")\n\nggplot(inner_data, aes(x = Period, y = iPod)) +\n  geom_line(color = \"darkorange\") +\n  geom_point(color = \"darkorange\") +\n  labs(\n    title = \"inner join: iPod sales history\",\n    x = \"quarter\",\n    y = \"iPod sales (millions)\"\n  )\n\n\n\n\n\n\n\n\n\n\n\n Back to top"
+    "text": "Codelibrary(tidyverse)\n\n\n\nCodepenguins &lt;- read.csv(\"https://raw.githubusercontent.com/allisonhorst/palmerpenguins/main/inst/extdata/penguins.csv\")\n\n\nGraph A\n\nCodeggplot(penguins, aes(x = flipper_length_mm, y = body_mass_g)) +\n  geom_point(color = \"steelblue\") +\n  labs(title = \"Quantitative + Quantitative\", x = \"Flipper Length (mm)\", y = \"Body Mass (g)\") +\n  theme_minimal()\n\n\n\n\n\n\n\nGraph B\n\nCodeggplot(penguins, aes(x = species, y = body_mass_g)) +\n  geom_point(color = \"steelblue\", size = 2) +\n  labs(title = \"Categorical + Quantitative\", x = \"Species\", y = \"Body Mass (g)\") +\n  theme_minimal()\n\n\n\n\n\n\n\n#Graph C\n\nCodeggplot(penguins, aes(x = species, y = sex)) +\n  geom_point(color = \"steelblue\", size = 2) +\n  labs(title = \"Categorical + Categorical\", x = \"Species\", y = \"Sex\") +\n  theme_minimal()\n\n\n\n\n\n\n\n##Exam 2##\n\nCodelibrary(tidyverse)\n\napple &lt;- read.csv(\n  \"https://raw.githubusercontent.com/kjhealy/apple/master/data/apple-all-products-quarterly-sales.csv\"\n)\n\n# iPod dataset\nipod &lt;- apple |&gt;\n  select(Period, iPod) |&gt;\n  filter(!is.na(iPod))\n\n# iPhone dataset\niphone &lt;- apple |&gt;\n  select(Period, iPhone) |&gt;\n  filter(!is.na(iPhone))\n\n# left join\nleft_data &lt;- ipod |&gt;\n  left_join(iphone, by = \"Period\")\n\nggplot(left_data, aes(x = Period, y = iPod)) +\n  geom_line(color = \"darkgreen\") +\n  geom_point(color = \"darkgreen\") +\n  labs(\n    title = \"left join: iPod sales history\",\n    x = \"quarter\",\n    y = \"iPod sales (millions)\"\n  )\n\n\n\n\n\n\n\n\nCode#inner join instead\ninner_data &lt;- ipod |&gt;\n  inner_join(iphone, by = \"Period\")\n\nggplot(inner_data, aes(x = Period, y = iPod)) +\n  geom_line(color = \"darkorange\") +\n  geom_point(color = \"darkorange\") +\n  labs(\n    title = \"inner join: iPod sales history\",\n    x = \"quarter\",\n    y = \"iPod sales (millions)\"\n  )\n\n\n\n\n\n\n\nExam 3\nMissing Data & Selection Bias: How Does Using drop_na() Affect Our Understanding of Mount Everest Expeditions?\n\nCodelibrary(tidyverse)\n\nmembers &lt;- read_csv(\"https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2020/2020-09-22/members.csv\")\n\n\n\nCodeeverest &lt;- members |&gt;\n  filter(peak_id == \"EVER\")\n\n\n\nCode# check 1996 which is the year in the movie of Everest\neverest_1996 &lt;- everest |&gt;\n  filter(year == 1996)\n\n\n\nCode# Identify missing data\neverest |&gt;\n  summarize(\n    total = n(),\n    missing_age = sum(is.na(age)),\n    missing_pct = mean(is.na(age)) * 100\n  )\n\n# A tibble: 1 × 3\n  total missing_age missing_pct\n  &lt;int&gt;       &lt;int&gt;       &lt;dbl&gt;\n1 21813         816        3.74\n\n\n\nCode# whether the missing values are concentrated in a specific group of people\neverest |&gt;\n  group_by(hired) |&gt;\n  summarize(\n    total = n(),\n    missing_age = sum(is.na(age)),\n    missing_pct = mean(is.na(age)) * 100\n  )\n\n# A tibble: 2 × 4\n  hired total missing_age missing_pct\n  &lt;lgl&gt; &lt;int&gt;       &lt;int&gt;       &lt;dbl&gt;\n1 FALSE 15083         459        3.04\n2 TRUE   6730         357        5.30\n\n\n\nCode# Remove records with missing age values\neverest_clean &lt;- everest |&gt;\n  drop_na(age)\n\n\n\nCode# Calculate success rates before removing missing values\neverest |&gt;\n  group_by(hired) |&gt;\n  summarize(\n    total = n(),\n    success_rate = mean(success, na.rm = TRUE) * 100\n  )\n\n# A tibble: 2 × 3\n  hired total success_rate\n  &lt;lgl&gt; &lt;int&gt;        &lt;dbl&gt;\n1 FALSE 15083         34.0\n2 TRUE   6730         73.0\n\n\n\nCode# Calculate success rates after removing missing values\neverest_clean |&gt;\n  group_by(hired) |&gt;\n  summarize(\n    total = n(),\n    success_rate = mean(success, na.rm = TRUE) * 100\n  )\n\n# A tibble: 2 × 3\n  hired total success_rate\n  &lt;lgl&gt; &lt;int&gt;        &lt;dbl&gt;\n1 FALSE 14624         34.4\n2 TRUE   6373         75.8\n\n\n\nCodeeverest |&gt;\n  group_by(hired) |&gt;\n  summarize(\n    missing_pct = mean(is.na(age)) * 100\n  ) |&gt;\n  mutate(\n    hired = if_else(hired, \"Hired\", \"Non-hired\")\n  ) |&gt;\n  ggplot(aes(x = hired, y = missing_pct, fill = hired)) +\n  geom_col(width = 0.6) +\n  geom_text(\n    aes(label = paste0(round(missing_pct, 2), \"%\")),\n    vjust = -0.5\n  ) +\n  scale_fill_manual(\n    values = c(\"Non-hired\" = \"steelblue\",\n               \"Hired\" = \"darkorange\")\n  ) +\n  labs(\n    title = \"Missing Age by Climber Type\",\n    x = NULL,\n    y = \"Missing Age (%)\"\n  ) +\n  ylim(0, 6) +\n  theme_minimal() +\n  theme(legend.position = \"none\")\n\n\n\n\n\n\n\n\nCode# Combine the original and cleaned datasets\neverest_compare &lt;- bind_rows(\n  everest |&gt;\n    mutate(dataset = \"Before\"),\n  everest_clean |&gt;\n    mutate(dataset = \"After\")\n)\n\n\n\nCodeeverest_compare |&gt;\n  group_by(dataset, hired) |&gt;\n  summarize(\n    success_rate = mean(success, na.rm = TRUE) * 100,\n    .groups = \"drop\"\n  ) |&gt;\n  mutate(\n    hired = if_else(hired, \"Hired\", \"Non-hired\"),\n    dataset = factor(dataset, levels = c(\"Before\", \"After\"))\n  ) |&gt;\n  ggplot(aes(x = dataset, y = success_rate, fill = hired)) +\n  geom_col(position = \"dodge\", width = 0.7) +\n  geom_text(\n    aes(label = paste0(round(success_rate, 2), \"%\")),\n    position = position_dodge(width = 0.7),\n    vjust = -0.5\n  ) +\n  scale_fill_manual(\n    values = c(\"Non-hired\" = \"steelblue\",\n               \"Hired\" = \"darkorange\")\n  ) +\n  labs(\n    title = \"Success Rate Before vs. After drop_na()\",\n    x = NULL,\n    y = \"Success Rate (%)\",\n    fill = \"Climber Type\"\n  ) +\n  ylim(0, 100) +\n  theme_minimal()\n\n\n\n\n\n\n\n\n\n\n\n Back to top"
   },
   {
     "objectID": "ica/15-data-import.html",
@@ -1113,5 +1113,285 @@
     "title": "Data Import",
     "section": "Project Data",
     "text": "Project Data\n✏️ Explore New Data for Projects\nLet’s practice the above ideas while also planting some seeds for the course project. Each group will pick and analyze their own dataset. The people you’re sitting with today aren’t necessarily your project groups! BUT do some brainstorming together:\n\nShare with each other: What are some personal hobbies or passions or things you’ve been thinking about or things you’d like to learn more about? Don’t think too hard about this! Just share what’s at the top of mind today.\nEach individual: Find a dataset online that’s related to one of the topics you shared in the above prompt.\nDiscuss what data you found with your group!\nLoad the data into RStudio, perform some basic checks, and perform some preliminary cleaning, as necessary."
+  },
+  {
+    "objectID": "extra/extra-README.html",
+    "href": "extra/extra-README.html",
+    "title": "Extras",
+    "section": "",
+    "text": "This section contains the extra work.\nmore than the required coursework, I wanted to explore how data science could connect with my personal interests, academic research, and off campus experiences. This section brings together my additional explorations using R and the coding I learned in STAT112.\n::::"
+  },
+  {
+    "objectID": "extra/extra-README.html#extras-in-coursework",
+    "href": "extra/extra-README.html#extras-in-coursework",
+    "title": "Extras",
+    "section": "📚 Extras in Coursework",
+    "text": "📚 Extras in Coursework\nThroughout the semester, I completed all the extra challenges in my homework assignments. I wanted to explore more than what was required and become more comfortable with R. For each exam video, I tried to address the feedback from my previous exam and improve both my analysis and the way I communicated my findings. I also kept up with my weekly reflections and regularly reorganized my class notes and R code. This helped me connect what I learned each week and better understand my own learning progress throughout the semester."
+  },
+  {
+    "objectID": "extra/extra-README.html#sustainability-research",
+    "href": "extra/extra-README.html#sustainability-research",
+    "title": "Extras",
+    "section": "🌱 Sustainability Research",
+    "text": "🌱 Sustainability Research\nDuring my policy research internship at RCE, I applied what I learned in Data Science to explore corporate sustainability and environmental performance. I used R to organize environmental data, calculate percentage changes, and visualize carbon emissions from corporate sustainability reports. Skills: Data Wrangling, Reshape, Multivariate Visualization"
+  },
+  {
+    "objectID": "extra/extra-README.html#explore-my-data-analysis",
+    "href": "extra/extra-README.html#explore-my-data-analysis",
+    "title": "Extras",
+    "section": "## Explore My Data Analysis",
+    "text": "## Explore My Data Analysis\ntitle: “Extras” page-layout: full toc: false code-fold: true code-summary: “View R Code” —"
+  },
+  {
+    "objectID": "extra/extra-README.html#data-science-beyond-the-classroom",
+    "href": "extra/extra-README.html#data-science-beyond-the-classroom",
+    "title": "Extras",
+    "section": "Data Science Beyond the Classroom",
+    "text": "Data Science Beyond the Classroom\nDuring my policy research internship at the Regional Centre of Expertise on Education for Sustainable Development (RCE), I worked on corporate sustainability and ESG research.\nI wanted to apply what I learned in COMP/STAT112 to my research rather than only working with Excel.\nFor this project, I used publicly available environmental data from corporate sustainability reports.\n\nView R Codelibrary(tidyverse)"
+  },
+  {
+    "objectID": "extra/extra-README.html#carbon-emissions-and-circular-economy",
+    "href": "extra/extra-README.html#carbon-emissions-and-circular-economy",
+    "title": "Extras",
+    "section": "1. Carbon Emissions and Circular Economy",
+    "text": "1. Carbon Emissions and Circular Economy\nI explored how IKEA’s emissions from different waste treatment methods changed between FY2025 and FY2026.\n\nView R Codeikea &lt;- data.frame(\n  treatment = c(\n    \"Landfill\",\n    \"Incineration with recovery\",\n    \"Incineration without recovery\",\n    \"Composting\"\n  ),\n  FY2025 = c(1351519, 441216, 107750, 7509),\n  FY2026 = c(1179999, 399151, 96375, 7719)\n)"
+  },
+  {
+    "objectID": "extra/extra-README.html#reshaping-the-data",
+    "href": "extra/extra-README.html#reshaping-the-data",
+    "title": "Extras",
+    "section": "2. Reshaping the Data",
+    "text": "2. Reshaping the Data\nThe original data is in wide format. I used pivot_longer() to make it easier to compare the two years.\n\nView R Codeikea_long &lt;- ikea %&gt;%\n  pivot_longer(\n    cols = c(FY2025, FY2026),\n    names_to = \"year\",\n    values_to = \"emissions\"\n  )\n\n\n\nView R Codeggplot(ikea_long, aes(\n  x = treatment,\n  y = emissions,\n  fill = year\n)) +\n  geom_col(position = \"dodge\") +\n  coord_flip() +\n  scale_fill_manual(\n    values = c(\"darkred\", \"lightblue\")\n  ) +\n  labs(\n    title = \"what happens when a product life end?\",\n    x = NULL,\n    y = \"emissions (tonnes CO2e)\",\n    fill = \"year\"\n  ) +\n  theme_minimal()\n\n\n\nIKEA’s reported end-of-life emissions by waste treatment method.\n\n\n\nObservation: Landfill contributed the largest amount of emissions in both years. Although landfill emissions decreased in FY2026, it still remained the largest source of end-of-life emissions."
+  },
+  {
+    "objectID": "extra/extra-README.html#calculating-changes",
+    "href": "extra/extra-README.html#calculating-changes",
+    "title": "Extras",
+    "section": "3. Calculating % Changes",
+    "text": "3. Calculating % Changes\n\nView R Codeikea_change &lt;- ikea %&gt;%\n  mutate(change = (FY2026 - FY2025) / FY2025 * 100)\n\n\n\nView R Codeggplot(ikea_change, aes(x = treatment, y = change, fill = treatment)) +\n  geom_col() +\n  coord_flip() +\n  scale_fill_manual(\n    values = c(\n      \"darkred\",\n      \"lightblue\",\n      \"lightgreen\",\n      \"purple\"\n    )\n  ) +\n  labs(\n    title = \"How waste emissions changed?\",\n    subtitle = \"FY2025 to FY2026\",\n    x = NULL,\n    y = \"% Change\"\n  ) +\n  theme_minimal()\n\n\n\nPercentage change in emissions between FY2025 and FY2026.\n\n\n\nObservation: Most waste treatment categories showed a decrease in emissions. However, emissions from composting slightly increased."
+  },
+  {
+    "objectID": "extra/extra-README.html#understanding-the-overall-distribution",
+    "href": "extra/extra-README.html#understanding-the-overall-distribution",
+    "title": "Extras",
+    "section": "4. Understanding the Overall Distribution",
+    "text": "4. Understanding the Overall Distribution\n\nView R Codeikea_percent &lt;- ikea_long %&gt;%\n  group_by(year) %&gt;%\n  mutate(percent = emissions / sum(emissions) * 100)\n\n\n\nView R Codeggplot(ikea_percent, aes(x = year, y = percent, fill = treatment)) +\n  geom_col(width = 0.5) +\n  scale_fill_manual(\n    values = c(\"darkred\", \"lightblue\", \"lightgreen\", \"purple\")) +\n  labs(title = \"composition of waste emissions\", x = NULL, y = \"%\", fill = \"treatment\") +\n  theme_minimal()\n\n\n\nPercentage distribution of end-of-life emissions by treatment method.\n\n\n\nObservation: Even though the total amount of emissions decreased, the overall distribution did not change much. Landfill still stay around 70% of emissions in both years."
+  },
+  {
+    "objectID": "extra/extra-README.html#reflection",
+    "href": "extra/extra-README.html#reflection",
+    "title": "Extras",
+    "section": "Reflection",
+    "text": "Reflection\nI used to work with most of my research data in Excel. Taking this course gave me another way to organize, analyze and visualize information. I use what I learned in class and did more research on the coding that can help me in my environmental policy research internship off-campus.\nData Source: Inter IKEA Group Annual Report FY26, and I only grab the main numbers in the rstudio."
+  },
+  {
+    "objectID": "extra/extra-README.html#personal-coding-experiments",
+    "href": "extra/extra-README.html#personal-coding-experiments",
+    "title": "Extras",
+    "section": "🎨 Personal Coding Experiments",
+    "text": "🎨 Personal Coding Experiments\nI enjoy exploring how coding can connect with my personal interests and experiences. Besides creating an interactive map of my hometown and a photography puzzle, I also wanted to visualize my own experiences through data.\nSkills: Dates, Data Wrangling, Spatial Visualization, Multivariate Visualization\n\n\n\n\n\n\nNoteMy Experience Through Data\n\n\n\n\n\n\nView R Codelibrary(tidyverse)\n\nexperience &lt;- data.frame(\n  organization = c(\n    \"UCL\",\n    \"China Pacific Insurance\",\n    \"Yew Chung Education\",\n    \"International Student Program\",\n    \"Film Analysis\",\n    \"SPNN\",\n    \"Xinhua News Agency\",\n    \"RCE\"\n  ),\n  date = c(\n    \"2023-05-01\",\n    \"2023-08-01\",\n    \"2025-05-01\",\n    \"2025-08-01\",\n    \"2026-01-01\",\n    \"2026-06-01\",\n    \"2026-06-01\",\n    \"2026-11-01\"\n  ),\n  field = c(\n    \"Research\",\n    \"Marketing\",\n    \"Marketing\",\n    \"Education\",\n    \"Education\",\n    \"Media\",\n    \"Media\",\n    \"Research\"\n  )\n)\n\nexperience &lt;- experience %&gt;%\n  mutate(date = as.Date(date))\n\n\n\nView R Codeggplot(experience, aes(x = date, y = reorder(organization, date), color = field)) +\n  geom_point(size = 6) +\n  scale_color_manual(values = c(\"lightgreen\", \"darkorange\", \"lightblue\", \"violet\")) +\n  labs(title = \"My Journey Beyond the Classroom\", subtitle = \"2023–2026\", x = NULL, y = NULL, color = \"Field\") +\n  theme_minimal()\n\n\n\nThe starting months of my selected academic and professional experiences.\n\n\n\nLooking at my experiences through a timeline helped me recognize how my interests developed over time. My experiences gradually expanded from research and marketing to education and media. More recently, I returned to research through environmental policy and sustainability."
+  },
+  {
+    "objectID": "more_about_me.html#where-i-come-from",
+    "href": "more_about_me.html#where-i-come-from",
+    "title": "More About Me",
+    "section": "",
+    "text": "I am from Tianhe District in Guangzhou, Guangdong, China. I miss the most about my hometown is the traditional and local Cantonese food!\n\n\n\n\n\n\n\n\n\nMost Famous Cantonese food from Guangzhou\n\nMedia and Cultural Studies | International Studies\nHi! Welcome to my portfolio. This page is a little more about me outside of my Data Science coursework — the things I enjoy, create, and spend my time doing."
+  },
+  {
+    "objectID": "pcl/pcl.html#data-wrangling",
+    "href": "pcl/pcl.html#data-wrangling",
+    "title": "Pre-Class Learning",
+    "section": "Data Wrangling",
+    "text": "Data Wrangling\nHow to clean and organize data before creating a visualization.\n\nfilter() — Select rows\nselect() — Select columns\nmutate() — Create new variables\ngroup_by() — Group observations\nsummarise() — Summarize data\narrange() — Sort data"
+  },
+  {
+    "objectID": "pcl/pcl.html#dates",
+    "href": "pcl/pcl.html#dates",
+    "title": "Pre-Class Learning",
+    "section": "Dates",
+    "text": "Dates\nHow to work with time-related variables in R.\n\nymd()\nyear()\nmonth()\nday()\nwday()"
+  },
+  {
+    "objectID": "pcl/pcl.html#reshape",
+    "href": "pcl/pcl.html#reshape",
+    "title": "Pre-Class Learning",
+    "section": "Reshape",
+    "text": "Reshape\nChange the structure of a dataset between wide and long formats.\n\npivot_longer()\npivot_wider()\nnames_to\nvalues_to\nnames_from\nvalues_from"
+  },
+  {
+    "objectID": "pcl/pcl.html#join",
+    "href": "pcl/pcl.html#join",
+    "title": "Pre-Class Learning",
+    "section": "Join",
+    "text": "Join\nCombining information from different datasets through shared variables.\n\nleft_join()\nright_join()\ninner_join()\nfull_join()\n\nUnderstanding which observations are kept or removed when combining datasets."
+  },
+  {
+    "objectID": "pcl/pcl.html#factors",
+    "href": "pcl/pcl.html#factors",
+    "title": "Pre-Class Learning",
+    "section": "Factors",
+    "text": "Factors\nHow categorical variables are organized and ordered in R.\n\nfactor()\nlevels()\nReordering categories\nOrdered and unordered factors"
+  },
+  {
+    "objectID": "pcl/pcl.html#strings",
+    "href": "pcl/pcl.html#strings",
+    "title": "Pre-Class Learning",
+    "section": "Strings",
+    "text": "Strings\nHow to work with text as data.\n\nstr_detect()\nstr_length()\nstr_replace()\nstr_to_lower()\n\nStrings were useful in our instant noodle group project when working with product names and flavors."
+  },
+  {
+    "objectID": "pcl/pcl.html#data-import",
+    "href": "pcl/pcl.html#data-import",
+    "title": "Pre-Class Learning",
+    "section": "Data Import",
+    "text": "Data Import\nUnderstanding how to import datasets and recognize potential problems in raw data.\n\nread_csv()\nread_delim()\nColumn names\nVariable types\nMissing values"
+  },
+  {
+    "objectID": "pcl/pcl.html#exploratory-data-analysis",
+    "href": "pcl/pcl.html#exploratory-data-analysis",
+    "title": "Pre-Class Learning",
+    "section": "Exploratory Data Analysis",
+    "text": "Exploratory Data Analysis\nRemember to explore a dataset before drawing conclusions.\n\nSummary statistics\nData distribution\nMissing values\nOutliers\nRelationships between variables\nPotential bias\n\nEDA is an important part of our final group project."
+  },
+  {
+    "objectID": "pcl/pcl.html#crafting-sentences",
+    "href": "pcl/pcl.html#crafting-sentences",
+    "title": "Pre-Class Learning",
+    "section": "Crafting Sentences",
+    "text": "Crafting Sentences\nHow to communicate findings through clear and meaningful sentences.\n\nDescribe patterns\nSupport claims with data\nInterpret relationships\nRecognize limitations\nAvoid unsupported conclusions"
+  },
+  {
+    "objectID": "pcl/pcl.html#communication",
+    "href": "pcl/pcl.html#communication",
+    "title": "Pre-Class Learning",
+    "section": "Communication",
+    "text": "Communication\nHow to communicate data effectively to different audiences.\n\nData storytelling\nVisual design\nAudience awareness\nAccessibility\nClear interpretation"
+  },
+  {
+    "objectID": "pcl/pcl.html#effective-visualization",
+    "href": "pcl/pcl.html#effective-visualization",
+    "title": "Pre-Class Learning",
+    "section": "Effective Visualization",
+    "text": "Effective Visualization\nHow visual design affects the way people understand data.\n\nColor and visual encoding\nLabels and scales\nFigure captions and alt text\nAccessibility\nChoosing appropriate visualizations"
+  },
+  {
+    "objectID": "ica/ica-portfolio.html#dates",
+    "href": "ica/ica-portfolio.html#dates",
+    "title": "In-Class Activities",
+    "section": "09. Dates",
+    "text": "09. Dates\n\nWorking with time\nworking with dates in R. learned how to extract different parts of a date and use time related data to organize and visualize data.\n\nymd() year() month() day() wday()\n\nOpen this activity"
+  },
+  {
+    "objectID": "ica/ica-portfolio.html#reshape",
+    "href": "ica/ica-portfolio.html#reshape",
+    "title": "In-Class Activities",
+    "section": "10. Reshape",
+    "text": "10. Reshape\n\nChanging the structure of data\nwide and long data formats and how to transform a dataset depending on what I wanted to analyze.\nuseful in my sustainability research when working with environmental data from different years.\n\npivot_longer() pivot_wider() names_to values_to\n\nOpen this activity"
+  },
+  {
+    "objectID": "ica/ica-portfolio.html#join",
+    "href": "ica/ica-portfolio.html#join",
+    "title": "In-Class Activities",
+    "section": "11. Join",
+    "text": "11. Join\n\nBringing different datasets together\nThis activity helped me understand how information from different datasets can be connected through shared variables.\nMy exam 2 video is about this and different types of joins can produce different results.\n\nleft_join() right_join() inner_join() full_join()\n\nOpen this activity"
+  },
+  {
+    "objectID": "ica/ica-portfolio.html#factors",
+    "href": "ica/ica-portfolio.html#factors",
+    "title": "In-Class Activities",
+    "section": "12. Factors",
+    "text": "12. Factors\n\nOrganizing categorical variables\nI learned how R treats categorical variables and how changing their order can improve a visualization. this can also affect how people read the data.\n\nfactor() levels() reorder()\n\nOpen this activity"
+  },
+  {
+    "objectID": "ica/ica-portfolio.html#strings",
+    "href": "ica/ica-portfolio.html#strings",
+    "title": "In-Class Activities",
+    "section": "13. Strings",
+    "text": "13. Strings\n\nExploring text as data\nI learned how to identify patterns in text and create new variables based on written information.\nThis is somehow useful in our instant noodle group project when working with product names and flavors.\n\nstr_detect() str_length() str_replace() str_to_lower()\n\nOpen this activity"
+  },
+  {
+    "objectID": "ica/ica-portfolio.html#data-import",
+    "href": "ica/ica-portfolio.html#data-import",
+    "title": "In-Class Activities",
+    "section": "14. Data Import",
+    "text": "14. Data Import\n\nGetting data into R\nI learned how to import datasets from different sources and check the data for analysis.\n\nread_csv() read_delim() glimpse() is.na() .."
+  },
+  {
+    "objectID": "ica/ica-portfolio.html#exploratory-data-analysis",
+    "href": "ica/ica-portfolio.html#exploratory-data-analysis",
+    "title": "In-Class Activities",
+    "section": "15. Exploratory Data Analysis",
+    "text": "15. Exploratory Data Analysis\n\nUnderstanding the data before analyzing it\nEDA is an important part of our final group project.\nexamine distributions, missing values, relationships between variables, and potential limitations that might affect our findings.\n\nmean() median() count() is.na() summarise()"
+  },
+  {
+    "objectID": "ica/ica-portfolio.html#crafting-sentences",
+    "href": "ica/ica-portfolio.html#crafting-sentences",
+    "title": "In-Class Activities",
+    "section": "16. Crafting Sentences",
+    "text": "16. Crafting Sentences\n\nFrom visualization to interpretation\nI should be more aware of the importance of supporting my claims with actual data and avoiding conclusions that go beyond what the visualization shows.\n\ninterpretation evidence word choice limitations"
+  },
+  {
+    "objectID": "ica/ica-portfolio.html#communication",
+    "href": "ica/ica-portfolio.html#communication",
+    "title": "In-Class Activities",
+    "section": "17. Communication",
+    "text": "17. Communication\n\nTelling a story through data\nThis part of the course connected closely with my Media and Cultural Studies major.\nhow visual design and language influence the way people understand information.\n\ndata storytelling visual design audience communication"
+  },
+  {
+    "objectID": "tt/tt-README.html#geography-behind-ikea-names",
+    "href": "tt/tt-README.html#geography-behind-ikea-names",
+    "title": "TidyTuesday: Urban Green Space",
+    "section": "Geography Behind IKEA Names",
+    "text": "Geography Behind IKEA Names\nOctober 27, 2026 | Geography, Culture & Branding\nFor this TidyTuesday, I explored the Swedish places associated with IKEA furniture names. I was interested in what types of places IKEA uses and how these places are distributed across Sweden.\nSkills: Data Wrangling, Categorical Variables, Data Visualization\nExplore this project →"
+  },
+  {
+    "objectID": "tt/2026-10-27.html",
+    "href": "tt/2026-10-27.html",
+    "title": "The Geography Behind IKEA Names",
+    "section": "",
+    "text": "For this TidyTuesday, I wanted to explore the connection between IKEA furniture names and Swedish geography.\nThe dataset contains 178 observations and 8 variables, including information about Swedish places associated with IKEA product names.\nData Source: TidyTuesday — October 27, 2026\n\nCodelibrary(tidyverse)\n\nikea_places &lt;- read_csv(\n  \"https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2026/2026-10-27/ikea_places.csv\"\n)\n\n\n\n\n\n\n\n\nNoteExploring the Dataset\n\n\n\n\n\n\nCodedim(ikea_places)\n\n[1] 178   8\n\nCodehead(ikea_places)\n\n# A tibble: 6 × 8\n  name     place    municipality     county place_type latitude longitude osm_id\n  &lt;chr&gt;    &lt;chr&gt;    &lt;chr&gt;            &lt;chr&gt;  &lt;chr&gt;         &lt;dbl&gt;     &lt;dbl&gt; &lt;chr&gt; \n1 AGEN     Agen     Degerfors kommun Örebr… neighbour…     59.2      14.4 node/…\n2 AGEN     Agen     Filipstads komm… Värml… lake           59.8      14.1 relat…\n3 AGEN     Agen     Hällefors kommun Örebr… lake           59.9      14.5 relat…\n4 AGEN     Agen     Kristinehamns k… Värml… hamlet         59.3      14.2 node/…\n5 AGEN     Agen     Malung-Sälens k… Dalar… bay            60.3      13.9 node/…\n6 ANGERSBY Angersby Sunne kommun     Värml… hamlet         59.8      13.2 node/…\n\nCodesummary(ikea_places)\n\n        name           place        municipality       county   \n Length   :178   Length   :178   Length   :178   Length   :178  \n N.unique :100   N.unique :100   N.unique :117   N.unique : 20  \n N.blank  :  0   N.blank  :  0   N.blank  :  0   N.blank  :  0  \n Min.nchar:  4   Min.nchar:  4   Min.nchar: 10   Min.nchar:  9  \n Max.nchar: 12   Max.nchar: 14   Max.nchar: 21   Max.nchar: 20  \n                                                                \n     place_type     latitude       longitude           osm_id   \n Length   :178   Min.   :55.51   Min.   :11.23   Length   :178  \n N.unique : 22   1st Qu.:57.35   1st Qu.:13.61   N.unique :175  \n N.blank  :  0   Median :58.94   Median :14.89   N.blank  :  0  \n Min.nchar:  3   Mean   :59.01   Mean   :15.26   Min.nchar: 11  \n Max.nchar: 19   3rd Qu.:59.93   3rd Qu.:16.87   Max.nchar: 17  \n                 Max.   :65.50   Max.   :19.14   NAs      :  3  \n\nCodenames(ikea_places)\n\n[1] \"name\"         \"place\"        \"municipality\" \"county\"       \"place_type\"  \n[6] \"latitude\"     \"longitude\"    \"osm_id\"      \n\nCodestr(ikea_places)\n\nspc_tbl_ [178 × 8] (S3: spec_tbl_df/tbl_df/tbl/data.frame)\n $ name        : chr [1:178] \"AGEN\" \"AGEN\" \"AGEN\" \"AGEN\" ...\n $ place       : chr [1:178] \"Agen\" \"Agen\" \"Agen\" \"Agen\" ...\n $ municipality: chr [1:178] \"Degerfors kommun\" \"Filipstads kommun\" \"Hällefors kommun\" \"Kristinehamns kommun\" ...\n $ county      : chr [1:178] \"Örebro län\" \"Värmlands län\" \"Örebro län\" \"Värmlands län\" ...\n $ place_type  : chr [1:178] \"neighbourhood\" \"lake\" \"lake\" \"hamlet\" ...\n $ latitude    : num [1:178] 59.2 59.8 59.9 59.3 60.3 ...\n $ longitude   : num [1:178] 14.4 14.1 14.5 14.2 13.9 ...\n $ osm_id      : chr [1:178] \"node/4730856392\" \"relation/2380259\" \"relation/8080868\" \"node/7474538271\" ...\n - attr(*, \"spec\")=\n  .. cols(\n  ..   name = col_character(),\n  ..   place = col_character(),\n  ..   municipality = col_character(),\n  ..   county = col_character(),\n  ..   place_type = col_character(),\n  ..   latitude = col_double(),\n  ..   longitude = col_double(),\n  ..   osm_id = col_character()\n  .. )\n - attr(*, \"problems\")=&lt;pointer: 0x7b633e3640&gt;"
+  },
+  {
+    "objectID": "tt/2026-10-27.html#ikea-furniture-and-swedish-geography",
+    "href": "tt/2026-10-27.html#ikea-furniture-and-swedish-geography",
+    "title": "The Geography Behind IKEA Names",
+    "section": "",
+    "text": "For this TidyTuesday, I wanted to explore the connection between IKEA furniture names and Swedish geography.\nThe dataset contains 178 observations and 8 variables, including information about Swedish places associated with IKEA product names.\nData Source: TidyTuesday — October 27, 2026\n\nCodelibrary(tidyverse)\n\nikea_places &lt;- read_csv(\n  \"https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2026/2026-10-27/ikea_places.csv\"\n)\n\n\n\n\n\n\n\n\nNoteExploring the Dataset\n\n\n\n\n\n\nCodedim(ikea_places)\n\n[1] 178   8\n\nCodehead(ikea_places)\n\n# A tibble: 6 × 8\n  name     place    municipality     county place_type latitude longitude osm_id\n  &lt;chr&gt;    &lt;chr&gt;    &lt;chr&gt;            &lt;chr&gt;  &lt;chr&gt;         &lt;dbl&gt;     &lt;dbl&gt; &lt;chr&gt; \n1 AGEN     Agen     Degerfors kommun Örebr… neighbour…     59.2      14.4 node/…\n2 AGEN     Agen     Filipstads komm… Värml… lake           59.8      14.1 relat…\n3 AGEN     Agen     Hällefors kommun Örebr… lake           59.9      14.5 relat…\n4 AGEN     Agen     Kristinehamns k… Värml… hamlet         59.3      14.2 node/…\n5 AGEN     Agen     Malung-Sälens k… Dalar… bay            60.3      13.9 node/…\n6 ANGERSBY Angersby Sunne kommun     Värml… hamlet         59.8      13.2 node/…\n\nCodesummary(ikea_places)\n\n        name           place        municipality       county   \n Length   :178   Length   :178   Length   :178   Length   :178  \n N.unique :100   N.unique :100   N.unique :117   N.unique : 20  \n N.blank  :  0   N.blank  :  0   N.blank  :  0   N.blank  :  0  \n Min.nchar:  4   Min.nchar:  4   Min.nchar: 10   Min.nchar:  9  \n Max.nchar: 12   Max.nchar: 14   Max.nchar: 21   Max.nchar: 20  \n                                                                \n     place_type     latitude       longitude           osm_id   \n Length   :178   Min.   :55.51   Min.   :11.23   Length   :178  \n N.unique : 22   1st Qu.:57.35   1st Qu.:13.61   N.unique :175  \n N.blank  :  0   Median :58.94   Median :14.89   N.blank  :  0  \n Min.nchar:  3   Mean   :59.01   Mean   :15.26   Min.nchar: 11  \n Max.nchar: 19   3rd Qu.:59.93   3rd Qu.:16.87   Max.nchar: 17  \n                 Max.   :65.50   Max.   :19.14   NAs      :  3  \n\nCodenames(ikea_places)\n\n[1] \"name\"         \"place\"        \"municipality\" \"county\"       \"place_type\"  \n[6] \"latitude\"     \"longitude\"    \"osm_id\"      \n\nCodestr(ikea_places)\n\nspc_tbl_ [178 × 8] (S3: spec_tbl_df/tbl_df/tbl/data.frame)\n $ name        : chr [1:178] \"AGEN\" \"AGEN\" \"AGEN\" \"AGEN\" ...\n $ place       : chr [1:178] \"Agen\" \"Agen\" \"Agen\" \"Agen\" ...\n $ municipality: chr [1:178] \"Degerfors kommun\" \"Filipstads kommun\" \"Hällefors kommun\" \"Kristinehamns kommun\" ...\n $ county      : chr [1:178] \"Örebro län\" \"Värmlands län\" \"Örebro län\" \"Värmlands län\" ...\n $ place_type  : chr [1:178] \"neighbourhood\" \"lake\" \"lake\" \"hamlet\" ...\n $ latitude    : num [1:178] 59.2 59.8 59.9 59.3 60.3 ...\n $ longitude   : num [1:178] 14.4 14.1 14.5 14.2 13.9 ...\n $ osm_id      : chr [1:178] \"node/4730856392\" \"relation/2380259\" \"relation/8080868\" \"node/7474538271\" ...\n - attr(*, \"spec\")=\n  .. cols(\n  ..   name = col_character(),\n  ..   place = col_character(),\n  ..   municipality = col_character(),\n  ..   county = col_character(),\n  ..   place_type = col_character(),\n  ..   latitude = col_double(),\n  ..   longitude = col_double(),\n  ..   osm_id = col_character()\n  .. )\n - attr(*, \"problems\")=&lt;pointer: 0x7b633e3640&gt;"
+  },
+  {
+    "objectID": "tt/2026-10-27.html#what-types-of-places-does-ikea-use",
+    "href": "tt/2026-10-27.html#what-types-of-places-does-ikea-use",
+    "title": "The Geography Behind IKEA Names",
+    "section": "01. What Types of Places Does IKEA Use?",
+    "text": "01. What Types of Places Does IKEA Use?\n\nResearch Question\nWhat types of Swedish places are associated with IKEA furniture names?\n\nCodeplace_summary &lt;- ikea_places |&gt;\n  count(place_type) |&gt;\n  arrange(desc(n))\n\nggplot(place_summary, aes(x = reorder(place_type, n), y = n)) +\n  geom_col(fill = \"lightblue\") +\n  coord_flip() +\n  labs(title = \"Places in IKEA names\", x = \"type of Swedish place\", y = \"# of records\") +\n  theme_minimal()\n\n\n\nDistribution of Swedish place types associated with IKEA furniture names.\n\n\n\nhamlets with more than 80 records. IKEA furniture names by so many small places instead of famous cities. the horizontal bars makes it easier to read all the place types."
+  },
+  {
+    "objectID": "tt/2026-10-27.html#where-are-these-places-located",
+    "href": "tt/2026-10-27.html#where-are-these-places-located",
+    "title": "The Geography Behind IKEA Names",
+    "section": "02. Where Are These Places Located?",
+    "text": "02. Where Are These Places Located?\n\nResearch Question\nAre the Swedish places associated with IKEA furniture names evenly distributed across different counties?\n\nCodecounty_summary &lt;- ikea_places |&gt;\n  count(county) |&gt;\n  arrange(desc(n))\n\nggplot(county_summary, aes(x = reorder(county, n), y = n)) +\n  geom_col(fill = \"lightgreen\") +\n  coord_flip() +\n  labs(title = \"geographic distribution of IKEA names\", x = \"Swedish County\", y = \"# of Records\") +\n  theme_minimal()\n\n\n\nDistribution of IKEA-associated place records across Swedish counties.\n\n\n\nVastra Gotalands lan has 25 places, while Norrbottens lan only has one. The places are not evenly distributed across Sweden"
+  },
+  {
+    "objectID": "tt/2026-10-27.html#where-are-ikeas-hamlets",
+    "href": "tt/2026-10-27.html#where-are-ikeas-hamlets",
+    "title": "The Geography Behind IKEA Names",
+    "section": "03. Where Are IKEA’s Hamlets?",
+    "text": "03. Where Are IKEA’s Hamlets?\n\nResearch Question\nWhich Swedish counties have the most hamlets associated with IKEA furniture names?\n\nCodeikea_places |&gt;\n  filter(place_type == \"hamlet\") |&gt;\n  ggplot(aes(x = county)) +\n  geom_bar(fill = \"lightblue\") +\n  coord_flip() +\n  labs(title = \"where are IKEA's hamlets?\", x = \"Swedish County\", y = \"# of hamlets\")\n\n\n\nDistribution of IKEA-associated hamlets across Swedish counties.\n\n\n\nVastra Gotalands lan has the most hamlets with 12, followed by Skane lan with 10. kind of similar to Viz 2\n\nSkills Used\nread_csv() · count() · filter() · arrange() · reorder() · geom_col() · coord_flip()"
+  },
+  {
+    "objectID": "experience.html#environmental-policy-research",
+    "href": "experience.html#environmental-policy-research",
+    "title": "Experience",
+    "section": "Environmental & Policy Research",
+    "text": "Environmental & Policy Research\n\n\nRegional Centre of Expertise on Education for Sustainable Development (RCE)\nAssistant Policy Researcher\nRemote | Nov 2026 – Present\nCurrently working on sustainable development, ESG ratings, sustainable finance, and corporate environmental performance.\nI have been exploring how companies approach carbon reduction through green procurement and circular economy practices. My research covers brands including Apple, IKEA, and Arc’teryx.\nI also started applying what I learned in COMP/STAT112 to organize environmental data and create visualizations in R.\nExplore my sustainability data analysis →\n\n\nHong Kong Policy Research Institute\nAssistant Policy Researcher\nRemote | Jan 2026 – May 2026\nWorked on policy research related to environmental governance, regional development, and education in Hong Kong and mainland China.\nOne of my main projects was an independent policy research report on desertification control and environmental policy evaluation.\nI also worked on research related to APEC 2026, China’s 15th Five-Year Plan, Shenzhen–Hong Kong regional cooperation, and HKDSE education policies."
+  },
+  {
+    "objectID": "portfolio.html#extras",
+    "href": "portfolio.html#extras",
+    "title": "Data Science Portfolio",
+    "section": "",
+    "text": "I tried to complete all the extra challenges in my homework assignments, I also explored how R could be useful off campus. I applied what I learned to my sustainability policy research during my internship.\nExplore my Extras →"
   }
 ]

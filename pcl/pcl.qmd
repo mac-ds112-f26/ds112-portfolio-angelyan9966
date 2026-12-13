@@ -156,3 +156,194 @@ Notes on geographic data, maps, spatial layers, Leaflet, and static spatial visu
 :::
 
 ::::
+
+<style>
+
+.pcl-new-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin: 30px 0;
+}
+
+.pcl-new-grid p + ul,
+.pcl-new-grid p + ol {
+  margin-top: 12px;
+}
+
+.pcl-new-grid li {
+  margin-bottom: 5px;
+}
+
+@media (max-width: 800px) {
+  .pcl-new-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+</style>
+
+
+:::: {.pcl-new-grid}
+
+::: {.pcl-text-box .pink-box}
+
+## Effective Visualization
+
+How visual design affects the way people understand data.
+
+- Color and visual encoding
+- Labels and scales
+- Figure captions and alt text
+- Accessibility
+- Choosing appropriate visualizations
+
+:::
+
+::: {.pcl-text-box .blue-box}
+
+## Data Wrangling
+
+How to clean and organize data before creating a visualization.
+
+- `filter()` — Select rows
+- `select()` — Select columns
+- `mutate()` — Create new variables
+- `group_by()` — Group observations
+- `summarise()` — Summarize data
+- `arrange()` — Sort data
+
+:::
+
+::: {.pcl-text-box .yellow-box}
+
+## Dates
+
+How to work with time-related variables in R.
+
+- `ymd()`
+- `year()`
+- `month()`
+- `day()`
+- `wday()`
+
+:::
+
+::: {.pcl-text-box .green-box}
+
+## Reshape
+
+Change the structure of a dataset between wide and long formats.
+
+- `pivot_longer()`
+- `pivot_wider()`
+- `names_to`
+- `values_to`
+- `names_from`
+- `values_from`
+
+:::
+
+::: {.pcl-text-box .purple-box}
+
+## Join
+
+Combining information from different datasets through shared variables.
+
+- `left_join()`
+- `right_join()`
+- `inner_join()`
+- `full_join()`
+
+Understanding which observations are kept or removed when combining datasets.
+
+:::
+
+::: {.pcl-text-box .orange-box}
+
+## Factors
+
+How categorical variables are organized and ordered in R.
+
+- `factor()`
+- `levels()`
+- Reordering categories
+- Ordered and unordered factors
+
+:::
+
+::: {.pcl-text-box .pink-box}
+
+## Strings
+
+How to work with text as data.
+
+- `str_detect()`
+- `str_length()`
+- `str_replace()`
+- `str_to_lower()`
+
+Strings were useful in our instant noodle group project when working with product names and flavors.
+
+:::
+
+::: {.pcl-text-box .blue-box}
+
+## Data Import
+
+Understanding how to import datasets and recognize potential problems in raw data.
+
+- `read_csv()`
+- `read_delim()`
+- Column names
+- Variable types
+- Missing values
+
+:::
+
+::: {.pcl-text-box .yellow-box}
+
+## Exploratory Data Analysis
+
+Remember to explore a dataset before drawing conclusions.
+
+- Summary statistics
+- Data distribution
+- Missing values
+- Outliers
+- Relationships between variables
+- Potential bias
+
+EDA is an important part of our final group project.
+
+:::
+
+::: {.pcl-text-box .green-box}
+
+## Crafting Sentences
+
+How to communicate findings through clear and meaningful sentences.
+
+- Describe patterns
+- Support claims with data
+- Interpret relationships
+- Recognize limitations
+- Avoid unsupported conclusions
+
+:::
+
+::: {.pcl-text-box .purple-box}
+
+## Communication
+
+How to communicate data effectively to different audiences.
+
+- Data storytelling
+- Visual design
+- Audience awareness
+- Accessibility
+- Clear interpretation
+
+:::
+
+::::

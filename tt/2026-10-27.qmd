@@ -1,0 +1,121 @@
+---
+title: "The Geography Behind IKEA Names"
+subtitle: "TT 2"
+page-layout: full
+toc: false
+---
+
+## IKEA Furniture and Swedish Geography
+
+For this TidyTuesday, I wanted to explore the connection between IKEA furniture names and Swedish geography.
+
+The dataset contains 178 observations and 8 variables, including information about Swedish places associated with IKEA product names.
+
+**Data Source:** [TidyTuesday — October 27, 2026](https://github.com/rfordatascience/tidytuesday/tree/main/data/2026/2026-10-27)
+
+```{r}
+library(tidyverse)
+
+ikea_places <- read_csv(
+  "https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2026/2026-10-27/ikea_places.csv"
+)
+```
+
+::: {.callout-note collapse="true" icon=false}
+
+## Exploring the Dataset
+
+```{r}
+dim(ikea_places)
+head(ikea_places)
+summary(ikea_places)
+names(ikea_places)
+str(ikea_places)
+```
+
+:::
+
+
+## 01. What Types of Places Does IKEA Use?
+
+::: {.portfolio-card}
+
+**Research Question**
+
+What types of Swedish places are associated with IKEA furniture names?
+
+```{r}
+#| fig-cap: "Distribution of Swedish place types associated with IKEA furniture names."
+#| fig-alt: "A horizontal bar chart showing hamlets as the most frequently represented place type."
+
+place_summary <- ikea_places |>
+  count(place_type) |>
+  arrange(desc(n))
+
+ggplot(place_summary, aes(x = reorder(place_type, n), y = n)) +
+  geom_col(fill = "lightblue") +
+  coord_flip() +
+  labs(title = "Places in IKEA names", x = "type of Swedish place", y = "# of records") +
+  theme_minimal()
+```
+
+hamlets with more than 80 records. IKEA furniture names by so many small places instead of famous cities. the horizontal bars makes it easier to read all the place types.
+
+:::
+
+
+## 02. Where Are These Places Located?
+
+::: {.portfolio-card}
+
+**Research Question**
+
+Are the Swedish places associated with IKEA furniture names evenly distributed across different counties?
+
+```{r}
+#| fig-cap: "Distribution of IKEA-associated place records across Swedish counties."
+#| fig-alt: "A horizontal bar chart comparing the number of place records across Swedish counties."
+
+county_summary <- ikea_places |>
+  count(county) |>
+  arrange(desc(n))
+
+ggplot(county_summary, aes(x = reorder(county, n), y = n)) +
+  geom_col(fill = "lightgreen") +
+  coord_flip() +
+  labs(title = "geographic distribution of IKEA names", x = "Swedish County", y = "# of Records") +
+  theme_minimal()
+```
+
+Vastra Gotalands lan has 25 places, while Norrbottens lan only has one. The places are not evenly distributed across Sweden
+:::
+
+
+## 03. Where Are IKEA's Hamlets?
+
+::: {.portfolio-card}
+
+**Research Question**
+
+Which Swedish counties have the most hamlets associated with IKEA furniture names?
+
+```{r}
+#| fig-cap: "Distribution of IKEA-associated hamlets across Swedish counties."
+#| fig-alt: "A horizontal bar chart showing Västra Götaland and Skåne with the highest counts of hamlets."
+
+ikea_places |>
+  filter(place_type == "hamlet") |>
+  ggplot(aes(x = county)) +
+  geom_bar(fill = "lightblue") +
+  coord_flip() +
+  labs(title = "where are IKEA's hamlets?", x = "Swedish County", y = "# of hamlets")
+```
+
+Vastra Gotalands lan has the most hamlets with 12, followed by Skane lan with 10. kind of similar to Viz 2
+
+:::
+
+**Skills Used**
+
+`read_csv()` · `count()` · `filter()` · `arrange()` ·
+`reorder()` · `geom_col()` · `coord_flip()`

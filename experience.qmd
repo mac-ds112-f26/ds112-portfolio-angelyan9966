@@ -86,6 +86,43 @@ digital media, and cross-cultural communication.
 
 :::
 
+## Environmental & Policy Research
+
+:::: {.experience-grid}
+
+::: {.experience-card .green-card}
+
+### Regional Centre of Expertise on Education for Sustainable Development (RCE)
+
+**Assistant Policy Researcher**  
+*Remote | Nov 2026 – Present*
+
+Currently working on sustainable development, ESG ratings, sustainable finance, and corporate environmental performance.
+
+I have been exploring how companies approach carbon reduction through green procurement and circular economy practices. My research covers brands including Apple, IKEA, and Arc'teryx.
+
+I also started applying what I learned in COMP/STAT112 to organize environmental data and create visualizations in R.
+
+[Explore my sustainability data analysis →](extra/extra-README.qmd)
+
+:::
+
+::: {.experience-card .purple-card}
+
+### Hong Kong Policy Research Institute
+
+**Assistant Policy Researcher**  
+*Remote | Jan 2026 – May 2026*
+
+Worked on policy research related to environmental governance, regional development, and education in Hong Kong and mainland China.
+
+One of my main projects was an independent policy research report on desertification control and environmental policy evaluation.
+
+I also worked on research related to APEC 2026, China's 15th Five-Year Plan, Shenzhen–Hong Kong regional cooperation, and HKDSE education policies.
+
+:::
+
+::::
 
 ## Media and Communication
 
@@ -109,7 +146,6 @@ Also supported video production, photography, visual storytelling,
 and live event production.
 
 :::
-
 
 ::: {.experience-card .blue-card}
 
@@ -253,6 +289,7 @@ to support marketing research and decision-making.
 - Canva
 - Photography
 - Video production
+- FlutterFlow & Figma
 
 :::
 

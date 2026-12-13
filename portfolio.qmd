@@ -70,18 +70,34 @@ I became more interested not only in making a graph work, but also in thinking a
 
 :::
 
+::: {.portfolio-card}
+
+## Extras
+I tried to complete all the extra challenges in my homework assignments, I also explored how R could be useful off campus. I applied what I learned to my sustainability policy research during my internship.
+
+[Explore my Extras →](extra/extra-README.qmd)
+
+:::
 
 ## What I Learned
 
 Throughout the semester, I became more comfortable with:
 
+###💻Coding & Data Preparation
 - R and RStudio
 - Quarto
 - library and install packages
-- `ggplot2`
 - Choosing visualizations based on variable type
 - Histograms, density plots, boxplots, and scatterplots
-- Color, shape, faceting, and other visual encodings
-- Interactive and static maps
+- Color, shape, faceting, and other visual codings
+- Data wrangling, dates, reshaping, joining multiple datasets, factors and strings
 - Thinking  about effective visualization
 - The most interesting part is trying to work on the website and the styles like .css
+
+###📊Data Visualization
+
+- `ggplot2`
+- Univariate,Bivariate, Multivariate, Spatial, Histograms, density plots, boxplots, and scatterplots
+- Color, shape, size, and faceting
+- maps with `leaflet`
+- Effective visualization and accessibility

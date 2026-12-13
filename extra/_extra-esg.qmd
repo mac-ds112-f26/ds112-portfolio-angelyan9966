@@ -1,0 +1,140 @@
+---
+title: "Extras"
+page-layout: full
+toc: false
+code-fold: true
+code-summary: "View R Code"
+---
+
+## Data Science Beyond the Classroom
+
+During my policy research internship at the Regional
+Centre of Expertise on Education for Sustainable
+Development (RCE), I worked on corporate sustainability
+and ESG research.
+
+I wanted to apply what I learned in COMP/STAT112 to my
+research rather than only working with Excel.
+
+For this project, I used publicly available environmental
+data from corporate sustainability reports.
+
+```{r}
+library(tidyverse)
+```
+
+## 1. Carbon Emissions and Circular Economy
+
+I explored how IKEA's emissions from different waste treatment methods changed between FY2025 and FY2026.
+
+```{r}
+ikea <- data.frame(
+  treatment = c(
+    "Landfill",
+    "Incineration with recovery",
+    "Incineration without recovery",
+    "Composting"
+  ),
+  FY2025 = c(1351519, 441216, 107750, 7509),
+  FY2026 = c(1179999, 399151, 96375, 7719)
+)
+```
+
+## 2. Reshaping the Data
+
+The original data is in wide format. I used pivot_longer() to make it easier to compare the two years.
+
+```{r}
+ikea_long <- ikea %>%
+  pivot_longer(
+    cols = c(FY2025, FY2026),
+    names_to = "year",
+    values_to = "emissions"
+  )
+```
+
+```{r}
+#| fig-cap: "IKEA's reported end-of-life emissions by waste treatment method."
+#| fig-alt: "Grouped bar chart comparing emissions in FY2025 and FY2026."
+
+ggplot(ikea_long, aes(
+  x = treatment,
+  y = emissions,
+  fill = year
+)) +
+  geom_col(position = "dodge") +
+  coord_flip() +
+  scale_fill_manual(
+    values = c("darkred", "lightblue")
+  ) +
+  labs(
+    title = "what happens when a product life end?",
+    x = NULL,
+    y = "emissions (tonnes CO2e)",
+    fill = "year"
+  ) +
+  theme_minimal()
+```
+
+Observation: Landfill contributed the largest amount of emissions in both years. Although landfill emissions decreased in FY2026, it still remained the largest source of end-of-life emissions.
+
+## 3. Calculating % Changes
+
+```{r}
+ikea_change <- ikea %>%
+  mutate(change = (FY2026 - FY2025) / FY2025 * 100)
+```
+
+```{r}
+#| fig-cap: "Percentage change in emissions between FY2025 and FY2026."
+#| fig-alt: "Bar chart showing decreases in three waste treatment categories and an increase in composting."
+
+ggplot(ikea_change, aes(x = treatment, y = change, fill = treatment)) +
+  geom_col() +
+  coord_flip() +
+  scale_fill_manual(
+    values = c(
+      "darkred",
+      "lightblue",
+      "lightgreen",
+      "purple"
+    )
+  ) +
+  labs(
+    title = "How waste emissions changed?",
+    subtitle = "FY2025 to FY2026",
+    x = NULL,
+    y = "% Change"
+  ) +
+  theme_minimal()
+```
+
+Observation: Most waste treatment categories showed a decrease in emissions. However, emissions from composting slightly increased.
+
+## 4. Understanding the Overall Distribution
+
+```{r}
+ikea_percent <- ikea_long %>%
+  group_by(year) %>%
+  mutate(percent = emissions / sum(emissions) * 100)
+```
+
+```{r}
+#| fig-cap: "Percentage distribution of end-of-life emissions by treatment method."
+#| fig-alt: "stacked bar chart showing that landfill contributes most emissions in both years."
+
+ggplot(ikea_percent, aes(x = year, y = percent, fill = treatment)) +
+  geom_col(width = 0.5) +
+  scale_fill_manual(
+    values = c("darkred", "lightblue", "lightgreen", "purple")) +
+  labs(title = "composition of waste emissions", x = NULL, y = "%", fill = "treatment") +
+  theme_minimal()
+```
+
+Observation: Even though the total amount of emissions decreased, the overall distribution did not change much. Landfill still stay around 70% of emissions in both years.
+
+## Reflection
+
+I used to work with most of my research data in Excel. Taking this course gave me another way to organize, analyze and visualize information. I use what I learned in class and did more research on the coding that can help me in my environmental policy research internship off-campus.
+
+**Data Source:** Inter IKEA Group Annual Report FY26, and I only grab the main numbers in the rstudio.

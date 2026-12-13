@@ -3,3 +3,103 @@ title: "Extras"
 ---
 
 This section contains the extra work.
+
+more than the required coursework, I wanted to explore how data science could connect with my personal
+interests, academic research, and off campus experiences. This section brings together my additional explorations using R and the coding I learned in STAT112.
+
+::: {.portfolio-card}
+## 📚 Extras in Coursework
+Throughout the semester, I completed all the extra challenges in my homework assignments. I wanted to explore more than what was required and become more comfortable with R. For each exam video, I tried to address the feedback from my previous exam and improve both my analysis and the way I communicated my findings. I also kept up with my weekly reflections and regularly reorganized my class notes and R code. This helped me connect what I learned each week and better understand my own learning progress throughout the semester.
+:::
+
+:::: {.portfolio-card}
+## 🌱 Sustainability Research
+During my policy research internship at RCE, I applied what I learned in Data Science to explore corporate sustainability and environmental performance. I used R to organize environmental data, calculate percentage changes, and visualize carbon emissions from corporate sustainability reports.
+**Skills:** Data Wrangling, Reshape, Multivariate Visualization
+
+## Explore My Data Analysis
+{{< include _extra-esg.qmd >}}
+
+:::
+
+::::
+
+
+:::: {.portfolio-card}
+
+## 🎨 Personal Coding Experiments
+
+I enjoy exploring how coding can connect with my
+personal interests and experiences. Besides creating
+an interactive map of my hometown and a photography
+puzzle, I also wanted to visualize my own experiences
+through data.
+
+**Skills:** Dates, Data Wrangling, Spatial Visualization,
+Multivariate Visualization
+
+::: {.callout-note collapse="true" icon=false}
+
+## My Experience Through Data
+
+```{r}
+library(tidyverse)
+
+experience <- data.frame(
+  organization = c(
+    "UCL",
+    "China Pacific Insurance",
+    "Yew Chung Education",
+    "International Student Program",
+    "Film Analysis",
+    "SPNN",
+    "Xinhua News Agency",
+    "RCE"
+  ),
+  date = c(
+    "2023-05-01",
+    "2023-08-01",
+    "2025-05-01",
+    "2025-08-01",
+    "2026-01-01",
+    "2026-06-01",
+    "2026-06-01",
+    "2026-11-01"
+  ),
+  field = c(
+    "Research",
+    "Marketing",
+    "Marketing",
+    "Education",
+    "Education",
+    "Media",
+    "Media",
+    "Research"
+  )
+)
+
+experience <- experience %>%
+  mutate(date = as.Date(date))
+```
+
+```{r}
+#| fig-cap: "The starting months of my selected academic and professional experiences."
+#| fig-alt: "A timeline showing experiences in research, marketing, education and media from 2023 to 2026."
+
+ggplot(experience, aes(x = date, y = reorder(organization, date), color = field)) +
+  geom_point(size = 6) +
+  scale_color_manual(values = c("lightgreen", "darkorange", "lightblue", "violet")) +
+  labs(title = "My Journey Beyond the Classroom", subtitle = "2023–2026", x = NULL, y = NULL, color = "Field") +
+  theme_minimal()
+```
+
+Looking at my experiences through a timeline helped me recognize how my interests developed over time.
+My experiences gradually expanded from research and marketing to education and media. More recently,
+I returned to research through environmental policy and sustainability.
+
+:::
+
+::::
+
+
+

@@ -290,3 +290,18 @@ quantitative variables**, while using visualization to build a connected
 data story.
 
 :::
+
+::: {.portfolio-card}
+
+## Geography Behind IKEA Names
+
+**October 27, 2026 | Geography, Culture & Branding**
+
+For this TidyTuesday, I explored the Swedish places associated with IKEA furniture names. I was interested in what types of places IKEA uses and how these places are distributed across Sweden.
+
+**Skills:** Data Wrangling, Categorical Variables,
+Data Visualization
+
+[Explore this project →](2026-10-27.qmd)
+
+:::
