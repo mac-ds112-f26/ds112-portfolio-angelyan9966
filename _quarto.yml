@@ -4,6 +4,8 @@ project:
   execute-dir: project
   resources:
     - assets/**
+    - presentation/**
+    - pvj/Final-PVJ-Angel-Yan.png
 
 website:
   title: "Angel Yan"
@@ -36,14 +38,13 @@ website:
             href: ica/ica-portfolio.qmd
 
           - text: "Extras"
-            href: extra/extra-sample1.qmd
+            href: extra/extra-README.qmd
 
       - text: "Experience"
         href: experience.qmd
 
   sidebar:
     title: "Angel Yan"
-
 
 format:
   html:
@@ -67,7 +68,7 @@ format:
     code-link: true
     code-line-numbers: true
     code-block-bg: true
-    code-block-border-left: "#1482FA"
+    code-block-border-left: "#1472FA"
     code-tools: true
     code-fold: true
 
@@ -75,16 +76,14 @@ format:
     number-sections: false
     toc-expand: true
 
-
 execute:
   echo: true
   warning: false
   error: false
   cache: false
 
-
 editor:
   mode: source
 
   markdown:
-    wrap: sentence
+    wrap: none
